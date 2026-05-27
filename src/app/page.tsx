@@ -17,8 +17,7 @@ export default function HomePage() {
     { name: "Reservations", href: "/reservations" },
     { name: "About", href: "/about" },
     { name: "Careers", href: "/careers" },
-    { name: "Contact", href: "/contact" },
-    { name: "Dietary", href: "/dietary-accommodations" }
+    { name: "Contact", href: "/contact" },    { name: "Dietary", href: "/dietary-accommodations" }
   ];
 
   const footerNavItems = [
@@ -89,9 +88,8 @@ export default function HomePage() {
           heading={[{ type: "text", content: "Culinary Excellence Rooted in New Orleans Tradition" }]}
           buttons={[{ text: "Learn Our Story", href: "/about" }]}
           useInvertedBackground={true}
-          image={{
-            src: "http://img.b2bpic.net/free-photo/man-preparing-salad-with-fresh-vegetables-wooden-table-cooking-tasty-healthy-food-black-background-vegetarian-food-healthy-cooking-concept-close-up_639032-431.jpg",            alt: "Chef artfully preparing fresh seafood"
-          }}
+          imageSrc="http://img.b2bpic.net/free-photo/man-preparing-salad-with-fresh-vegetables-wooden-table-cooking-tasty-healthy-food-black-background-vegetarian-food-healthy-cooking-concept-close-up_639032-431.jpg"
+          imageAlt="Chef artfully preparing fresh seafood"
         />
       </div>
 
