@@ -79,16 +79,14 @@ export default function HomePage() {
           textPosition="bottom"
           buttons={[
             { text: "Reserve a Table", href: "/reservations" },
-            { text: "Explore the Menu", href: "/menu" },
+            { text: "Explore the Menu", href: "/menu" }
           ]}
-          useInvertedBackground={false}
         />
       </div>
 
       <div id="about-philosophy" data-section="about-philosophy">
         <InlineImageSplitTextAbout
           heading={[{ type: "text", content: "Culinary Excellence Rooted in New Orleans Tradition" }]}
-          description="At GW Fins, our philosophy is simple yet profound: to showcase the unparalleled beauty of fresh, seasonal seafood. Our chefs meticulously craft a daily-changing menu, employing subtle techniques that elevate the natural flavors and textures of each day's freshest catch. Experience elegant simplicity and exceptional Southern hospitality."
           buttons={[{ text: "Learn Our Story", href: "/about" }]} 
           useInvertedBackground={true}
           imageSrc="http://img.b2bpic.net/free-photo/man-preparing-salad-with-fresh-vegetables-wooden-table-cooking-tasty-healthy-food-black-background-vegetarian-food-healthy-cooking-concept-close-up_639032-431.jpg"
@@ -150,7 +148,7 @@ export default function HomePage() {
             { title: "Explore", items: footerNavItems },
             { title: "About Us", items: aboutUsNavItems },
             { title: "Connect", items: connectNavItems },
-            { title: "Legal", items: legalNavItems },
+            { title: "Legal", items: legalNavItems }
           ]}
           bottomLeftText="© 2024 GW Fins. All rights reserved."
           bottomRightText="Made with ❤️ by Popmenu"
